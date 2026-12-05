@@ -1,0 +1,3 @@
+tests/
+playwright.config.js
+package-lock.json
